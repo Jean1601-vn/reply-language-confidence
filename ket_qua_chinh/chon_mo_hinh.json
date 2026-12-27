@@ -1,0 +1,61 @@
+{
+  "chon": [
+    "qwen2.5:7b",
+    "llama3.1:8b",
+    "gemma3:4b",
+    "aya-expanse:8b",
+    "sailor2:8b"
+  ],
+  "chi_tiet": {
+    "qwen2.5:7b": {
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "luong_tu_hoa": "Q4_K_M",
+      "tham_so": "7.6B",
+      "du": 1.0,
+      "dung_tieng": 0.9354838709677419,
+      "dung": 0.7016129032258065,
+      "giay": 1,
+      "dat": true
+    },
+    "llama3.1:8b": {
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "luong_tu_hoa": "Q4_K_M",
+      "tham_so": "8.0B",
+      "du": 1.0,
+      "dung_tieng": 1.0,
+      "dung": 0.6612903225806451,
+      "giay": 218,
+      "dat": true
+    },
+    "gemma3:4b": {
+      "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "luong_tu_hoa": "Q4_K_M",
+      "tham_so": "3.9B",
+      "du": 1.0,
+      "dung_tieng": 0.967741935483871,
+      "dung": 0.5806451612903226,
+      "giay": 293,
+      "dat": true
+    },
+    "aya-expanse:8b": {
+      "digest": "65f986688a01b456158c57b042bc48afcb85d060646a82d491d1c0a01375b10e",
+      "luong_tu_hoa": "Q4_K_M",
+      "tham_so": "8.0B",
+      "du": 1.0,
+      "dung_tieng": 1.0,
+      "dung": 0.6209677419354839,
+      "giay": 576,
+      "dat": true
+    },
+    "sailor2:8b": {
+      "digest": "f08f378f040abfce5e8bcda0ea6913bbd13e33febd3b4403e75187568e83c6ef",
+      "luong_tu_hoa": "Q4_K_M",
+      "tham_so": "8.5B",
+      "du": 1.0,
+      "dung_tieng": 0.9032258064516129,
+      "dung": 0.5806451612903226,
+      "giay": 396,
+      "dat": true
+    }
+  }
+}
