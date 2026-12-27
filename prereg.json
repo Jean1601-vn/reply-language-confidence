@@ -1,0 +1,10 @@
+{
+  "alpha": 0.05,
+  "sesoi_diem": 5,
+  "min_mo_hinh": 3,
+  "min_cap_cung_sai": 50,
+  "min_dung_ngon_ngu": 0.9,
+  "min_tra_loi_du": 0.95,
+  "mo_hinh": [],
+  "osf_link": null
+}

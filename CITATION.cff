@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite this repository."
+title: "Requested reply language and stated confidence in wrong answers: questions, code and results"
+type: dataset
+authors:
+  - family-names: Nguyen
+    given-names: Le Anh Duc
+    affiliation: "Academy of Finance, Hanoi, Vietnam"
+version: 1.0.0
+date-released: 2026-12-27

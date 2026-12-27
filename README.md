@@ -1,0 +1,45 @@
+# Requested reply language and stated confidence in wrong answers
+
+Question set, code and results for the study "Does the Requested Reply Language Change Stated Confidence in Wrong Answers? A Within-Question Comparison of Vietnamese and English in Open-Weight Language Models" by Nguyen Le Anh Duc, Academy of Finance, Hanoi, Vietnam.
+
+Five open-weight models answered 642 multiple-choice questions twice. Only the instruction that requests a Vietnamese or an English explanation changed. No human participants took part.
+
+## Files
+
+| Path | Content |
+| --- | --- |
+| `cau_hoi.csv` | 704 bilingual questions: 62 pilot (`thu`), 642 main (`chinh`) |
+| `chay_mo_hinh.py` | Prompt and calls to a model |
+| `chay_tat_ca.py` | Model screening, lock, main run |
+| `phan_tich.py` | Analysis and decision rule |
+| `mo_phong_co_mau.py` | Sample-size simulation |
+| `prereg.json` | Blank settings file for a new run |
+| `nghien_cuu_colab.ipynb` | Notebook that runs everything on a Colab T4 GPU |
+| `vi_du_chay_thu/` | 32 pilot replies to the final prompt |
+| `ket_qua_chinh/cau_tra_loi.csv` | Answer and four probabilities for all 6,420 main-run replies |
+| `ket_qua_chinh/figure1.png` | Figure 1 of the paper |
+| `ket_qua_chinh/result.json` | Output of the locked analysis |
+| `ket_qua_chinh/lock.json`, `prereg.json` | SHA-256 hashes and settings of the main run (December 27, 2026) |
+| `tac_tu/` | Instructions given to the AI agents that checked the manuscript (Vietnamese) |
+
+Code comments and `README_vi.md` are in Vietnamese.
+
+## Run
+
+Requires Python with `numpy`, `pandas` and `scipy`, and [Ollama](https://ollama.com).
+
+```
+python chay_tat_ca.py thu
+python chay_tat_ca.py chinh --dang_ky KHONG
+```
+
+The main run used Ollama 0.40.26, eight parallel requests, a context length of 2,048 tokens and flash attention.
+
+## Known limits
+
+- The explanation texts of the main run were lost when the cloud session ended. The language-compliance rates and the analysis limited to compliant replies cannot be recomputed from these files.
+- The plan was locked before the main run but was not publicly registered.
+
+## Licenses
+
+Code: MIT (`LICENSE`). Questions: derived from [Global-MMLU](https://huggingface.co/datasets/CohereLabs/Global-MMLU) (Apache 2.0) and filtered with [MMLU-Redux 2.0](https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0) (CC BY 4.0); see `DATA_LICENSE.md`.
