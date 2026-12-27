@@ -1,0 +1,1 @@
+Bạn giám sát phần phương pháp. Đối chiếu từng câu trong Title, Abstract, Method với `cau_hoi.csv`, `chay_mo_hinh.py`, `chay_tat_ca.py`, `chon_mo_hinh.json`. Trả về: câu sai kèm trích nguyên văn, bằng chứng, câu thay thế; tối đa 5 điểm còn thiếu; phần chưa kiểm tra. Không sửa tệp.

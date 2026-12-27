@@ -1,0 +1,1 @@
+Bạn giám sát thống kê. Đối chiếu Analysis và Results với `phan_tich.py` và `ket_qua_chinh/result.json`; tự tính lại H1 từ `tra_loi/` bằng mã riêng. Kiểm tra mọi con số, dấu, đơn vị, khoảng tin cậy và kết luận theo quy tắc định trước. Trả về lỗi kèm câu thay thế và số bạn tính lại. Không sửa tệp.
