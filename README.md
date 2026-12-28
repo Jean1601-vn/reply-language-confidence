@@ -1,6 +1,6 @@
 # Requested reply language and stated confidence
 
-Question set, code and results for the paper "Does the Requested Reply Language Change Stated Confidence? Two Within-Question Studies of Vietnamese and English in Open-Weight Language Models" by Nguyen Le Anh Duc, Academy of Finance, Hanoi, Vietnam.
+Question set, code and results for the paper "Does the Requested Reply Language Change Stated Confidence? Two Within-Question Studies of Vietnamese and English in Open-Weight Language Models" by Nguyen Le Anh Duc, independent researcher, Hanoi, Vietnam.
 
 Study 1: five open-weight models answered 642 multiple-choice questions twice. Only the instruction that requests a Vietnamese or an English explanation changed. Study 2: the same models and questions, with the language of the instruction and the requested reply language crossed, the display order reversed, and reworded, repeated and one-language prompts added. No human participants took part.
 
