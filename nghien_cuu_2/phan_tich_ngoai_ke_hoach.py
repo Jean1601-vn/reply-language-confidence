@@ -108,7 +108,8 @@ def nghien_cuu_2(x, w1, q):
     he_so = {m: 1.0 if "llama" in m else -1 / (len(ten) - 1) for m in ten}
 
     for t in ("vi", "en"):
-        in_ra("-", f"T1, {t} version shown first", pt.uoc(pt.lay(w[w.truoc == t], "P1")))
+        in_ra("6.3", f"T1, {t} version shown first", pt.uoc(pt.lay(w[w.truoc == t], "P1")))
+        in_ra("7", f"T1 without Llama, {t} version shown first", pt.uoc(pt.lay(w[(w.truoc == t) & ~ll], "P1")))
     for m in ten:
         in_ra("6.3", f"T3 without {m}", pt.uoc(pt.lay(w[w.mo_hinh != m], "T"), nhom="truoc"))
     in_ra("6.3", "T3, audited key", pt.uoc(pt.lay(w[w.kiem == "ok"], "T"), nhom="truoc"))
@@ -148,6 +149,9 @@ def nghien_cuu_2(x, w1, q):
         in_ra("T9", f"confidence, Vietnamese minus English prompts, {m}", pt.uoc(v(w[w.mo_hinh == m], "don")))
     # the same 322 questions with both versions shown (planned estimate for the average: tru_T in result.json)
     w["don_tru"] = w.don - w["T"]
+    giong = w[ll & w.don.notna() & (wd.don_en == wd.don_vi)]  # Llama, same correctness with both one-language prompts
+    in_ra("-", "Llama, one-language difference, same correctness", pt.uoc(v(giong, "don")))
+    in_ra("-", "Llama, VI / VI minus EN / EN, same questions", pt.uoc(v(giong, "T")))
     nua = w[w.don.notna()]
     in_ra("6.6", "Llama, VI / VI minus EN / EN on the 322 questions", pt.uoc(v(nua[nua.mo_hinh.str.contains("llama")], "T")))
     in_ra("-", "Llama, one-language difference minus VI / VI minus EN / EN", pt.uoc(v(nua[nua.mo_hinh.str.contains("llama")], "don_tru")))
