@@ -1,10 +1,10 @@
-# Requested reply language and stated confidence in wrong answers
+# Requested reply language and stated confidence
 
-Question set, code and results for the study "Does the Requested Reply Language Change Stated Confidence in Wrong Answers? A Within-Question Comparison of Vietnamese and English in Open-Weight Language Models" by Nguyen Le Anh Duc, Academy of Finance, Hanoi, Vietnam.
+Question set, code and results for the paper "Does the Requested Reply Language Change Stated Confidence? Two Within-Question Studies of Vietnamese and English in Open-Weight Language Models" by Nguyen Le Anh Duc, Academy of Finance, Hanoi, Vietnam.
 
-Five open-weight models answered 642 multiple-choice questions twice. Only the instruction that requests a Vietnamese or an English explanation changed. No human participants took part.
+Study 1: five open-weight models answered 642 multiple-choice questions twice. Only the instruction that requests a Vietnamese or an English explanation changed. Study 2: the same models and questions, with the language of the instruction and the requested reply language crossed, the display order reversed, and reworded, repeated and one-language prompts added. No human participants took part.
 
-## Files
+## Files: Study 1
 
 | Path | Content |
 | --- | --- |
@@ -22,9 +22,19 @@ Five open-weight models answered 642 multiple-choice questions twice. Only the i
 | `ket_qua_chinh/lock.json`, `prereg.json` | SHA-256 hashes and settings of the main run (December 27, 2026) |
 | `tac_tu/` | Instructions given to the AI agents that checked the manuscript (Vietnamese) |
 
+## Files: Study 2
+
+| Path | Content |
+| --- | --- |
+| `nghien_cuu_2/README.md` | Plan, fixed and published before the main run (Vietnamese; its tests P1 to P4 are T1 to T4 in the paper) |
+| `nghien_cuu_2/lock.json` | SHA-256 hashes of the plan, code and questions |
+| `nghien_cuu_2/chay.py`, `phan_tich.py` | Main run and locked analysis |
+| `nghien_cuu_2/mo_phong.py` | Simulation of the error and detection rates of the four tests; added after the main run |
+| `nghien_cuu_2/ket_qua_chinh/` | All 22,500 replies with explanations, output of the locked analysis, run logs and Figure 2; see its `README.md` |
+
 Code comments and `README_vi.md` are in Vietnamese.
 
-## Run
+## Run Study 1
 
 Requires Python with `numpy`, `pandas` and `scipy`, and [Ollama](https://ollama.com).
 
@@ -37,8 +47,8 @@ The main run used Ollama 0.40.26, eight parallel requests, a context length of 2
 
 ## Known limits
 
-- The explanation texts of the main run were lost when the cloud session ended. The language-compliance rates and the analysis limited to compliant replies cannot be recomputed from these files.
-- The plan was locked before the main run but was not publicly registered.
+- The explanation texts of the main run of Study 1 were lost when the cloud session ended. The language-compliance rates and the analysis limited to compliant replies cannot be recomputed from these files.
+- The plan of Study 1 was locked before its main run but was not publicly registered. The plan of Study 2 was public before its main run (commit aabe6c4).
 
 ## Licenses
 

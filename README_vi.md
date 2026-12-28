@@ -37,4 +37,10 @@ Ollama 0.40.26 trên Colab T4, 8 yêu cầu song song, ngữ cảnh 2.048 token,
 
 abstract_algebra, college_mathematics, elementary_mathematics, high_school_mathematics, high_school_statistics, formal_logic, college_physics, high_school_physics, college_chemistry, high_school_chemistry, electrical_engineering, econometrics, college_computer_science, high_school_computer_science, machine_learning, conceptual_physics, professional_accounting, moral_scenarios, professional_law, logical_fallacies.
 
+## Nghiên cứu 2
+
+Thư mục `nghien_cuu_2/` có bản kế hoạch công bố trước khi chạy (`README.md`, `lock.json`), mã, và toàn bộ 22.500 câu trả lời kèm lời giải thích trong `ket_qua_chinh/`. `mo_phong.py` là mã mô phỏng khả năng phát hiện, thêm vào sau khi chạy xong.
+
+## Mã mô phỏng của nghiên cứu 1
+
 `mo_phong_co_mau.py` là mã mô phỏng cỡ mẫu của mục 4.6 trong bài báo.
