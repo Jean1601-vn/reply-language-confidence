@@ -1,0 +1,25 @@
+{
+  "ten": "Nghien cuu 2: tach ngon ngu cau lenh khoi ngon ngu tra loi",
+  "mo_hinh": {
+    "qwen2.5:7b": "845dbda0ea48",
+    "llama3.1:8b": "46e0c10c039e",
+    "gemma3:4b": "68ceab7e468a",
+    "aya-expanse:8b": "65f986688a01",
+    "sailor2:8b": "f08f378f040a"
+  },
+  "mo_hinh_tach_rieng": "llama3.1:8b",
+  "ollama": "0.40.26",
+  "bien_moi_truong": {"OLLAMA_NUM_PARALLEL": "8", "OLLAMA_CONTEXT_LENGTH": "2048", "OLLAMA_FLASH_ATTENTION": "1"},
+  "temperature": 0,
+  "seed": 1,
+  "max_tokens": 450,
+  "so_cau_thu": 20,
+  "gpu": "Tesla T4",
+  "so_luot": 3,
+  "dung_khi_loi_lien_tiep": 24,
+  "alpha": 0.05,
+  "nguong_diem": 5,
+  "min_tra_loi_du": 0.95,
+  "min_dung_ngon_ngu": 0.8,
+  "min_mo_hinh": 3
+}
