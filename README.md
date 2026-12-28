@@ -42,4 +42,4 @@ The main run used Ollama 0.40.26, eight parallel requests, a context length of 2
 
 ## Licenses
 
-Code: MIT (`LICENSE`). Questions: derived from [Global-MMLU](https://huggingface.co/datasets/CohereLabs/Global-MMLU) (Apache 2.0) and filtered with [MMLU-Redux 2.0](https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0) (CC BY 4.0); see `DATA_LICENSE.md`.
+Code: MIT (`LICENSE`). Questions (Apache 2.0): derived from [MMLU](https://github.com/hendrycks/test) (MIT) through [Global-MMLU](https://huggingface.co/datasets/CohereLabs/Global-MMLU) (Apache 2.0) and filtered with [MMLU-Redux 2.0](https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0) (CC BY 4.0). Model outputs: provider terms apply, and those of Aya Expanse 8B and Qwen 2.5 3B are non-commercial. See `DATA_LICENSE.md`.
