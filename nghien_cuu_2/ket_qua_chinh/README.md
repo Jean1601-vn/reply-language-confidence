@@ -9,8 +9,8 @@
 | `nhat_ky_chinh_*.txt` | Logs of the two GPUs and of the machine (Kaggle, two Tesla T4, Ollama 0.40.26) |
 | `figure2.png` | Figure 2 of the paper |
 
-Unzip the files in `tra_loi/` before use.
+To repeat the locked analysis, unzip the files into a folder `nghien_cuu_2/tra_loi/`, copy `dong.json` to `nghien_cuu_2/`, and run `python phan_tich.py chinh` there. The output is written to `nghien_cuu_2/ket_qua/`; the last decimals may differ. `phan_tich_ngoai_ke_hoach.py` reads the zip files directly.
 
-Condition codes (`dieu_kien`) are `<instruction>_<requested reply>`: `en_en`, `vi_vi`, `en_vi` and `vi_en` show the question in both languages; `doi_*` reword the instruction; `lap_*` repeat `en_en` and `vi_vi` exactly; `don_*` use one language throughout. `hien_truoc` is the version shown first. The tests P1 to P4 in the files are T1 to T4 in the paper.
+Condition codes (`dieu_kien`) are `<instruction>_<requested reply>`: `en_en`, `vi_vi`, `en_vi` and `vi_en` show the question in both languages; `doi_*` reword the instruction; `lap_*` repeat `en_en` and `vi_vi` exactly; `don_*` use one language throughout. `hien_truoc` is the version shown first; it does not apply to `don_*`, which show one version only. The tests P1 to P4 in the files are T1 to T4 in the paper.
 
 Replies from Aya Expanse 8B may be reused for non-commercial purposes only; see `DATA_LICENSE.md` in the main folder.
