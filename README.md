@@ -30,13 +30,15 @@ Study 1: five open-weight models answered 642 multiple-choice questions twice. O
 | `nghien_cuu_2/lock.json` | SHA-256 hashes of the plan, code and questions |
 | `nghien_cuu_2/chay.py`, `phan_tich.py` | Main run and locked analysis |
 | `nghien_cuu_2/mo_phong.py` | Simulation of the error and detection rates of the four tests; added after the main run |
+| `nghien_cuu_2/phan_tich_ngoai_ke_hoach.py` | Unplanned analyses of both studies and the planned tests of Study 1, recomputed from the released data; each line names the section of the paper that it supports, or is marked "-" if the paper does not report it |
+| `nghien_cuu_2/ve_hinh.py` | Draws Figures 1 and 2 from the two `result.json` files |
 | `nghien_cuu_2/ket_qua_chinh/` | All 22,500 replies with explanations, output of the locked analysis, run logs and Figure 2; see its `README.md` |
 
 Code comments and `README_vi.md` are in Vietnamese.
 
 ## Run Study 1
 
-Requires Python with `numpy`, `pandas` and `scipy`, and [Ollama](https://ollama.com).
+Requires Python with `numpy`, `pandas` and `scipy`, and [Ollama](https://ollama.com). Work in a copy: the analysis writes to `ket_qua_chinh/` and overwrites the released `result.json`. To use the settings of the main run, start Ollama with `OLLAMA_NUM_PARALLEL=8 OLLAMA_CONTEXT_LENGTH=2048 OLLAMA_FLASH_ATTENTION=1 ollama serve`.
 
 ```
 python chay_tat_ca.py thu
@@ -44,6 +46,17 @@ python chay_tat_ca.py chinh --dang_ky KHONG
 ```
 
 The main run used Ollama 0.40.26, eight parallel requests, a context length of 2,048 tokens and flash attention.
+
+## Run the analyses of Study 2
+
+In `nghien_cuu_2/`, with `matplotlib` also installed for the figures:
+
+```
+python phan_tich_ngoai_ke_hoach.py
+python ve_hinh.py
+```
+
+To repeat the locked analysis, follow `nghien_cuu_2/ket_qua_chinh/README.md`.
 
 ## Known limits
 

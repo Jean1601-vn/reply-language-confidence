@@ -39,7 +39,7 @@ abstract_algebra, college_mathematics, elementary_mathematics, high_school_mathe
 
 ## Nghiên cứu 2
 
-Thư mục `nghien_cuu_2/` có bản kế hoạch công bố trước khi chạy (`README.md`, `lock.json`), mã, và toàn bộ 22.500 câu trả lời kèm lời giải thích trong `ket_qua_chinh/`. `mo_phong.py` là mã mô phỏng khả năng phát hiện, thêm vào sau khi chạy xong.
+Thư mục `nghien_cuu_2/` có bản kế hoạch công bố trước khi chạy (`README.md`, `lock.json`), mã, và toàn bộ 22.500 câu trả lời kèm lời giải thích trong `ket_qua_chinh/`. `mo_phong.py` là mã mô phỏng khả năng phát hiện; `phan_tich_ngoai_ke_hoach.py` tính lại các phân tích ngoài kế hoạch của cả hai nghiên cứu và các kiểm định của nghiên cứu 1; `ve_hinh.py` vẽ Hình 1 và Hình 2. Ba tệp này được thêm vào sau khi chạy xong.
 
 ## Mã mô phỏng của nghiên cứu 1
 

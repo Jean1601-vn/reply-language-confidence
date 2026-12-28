@@ -4,7 +4,7 @@ The MIT license in `LICENSE` covers the code in this repository only. The questi
 
 ## Questions
 
-Applies to `cau_hoi.csv` and `nghien_cuu_2/cau_hoi.csv`, to the copies of them embedded in the notebooks, and to question text quoted anywhere else in this repository. The filtered set is released under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0), the license of Global-MMLU.
+Applies to `cau_hoi.csv` and `nghien_cuu_2/cau_hoi.csv`, to the copies of them embedded in the notebooks, and to question text quoted anywhere else in this repository. The filtered set is released under the Apache License 2.0 (full text in `LICENSE-APACHE-2.0.txt`; https://www.apache.org/licenses/LICENSE-2.0), the license of Global-MMLU.
 
 | Source | License | Used for |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Applies to `ket_qua_chinh/cau_tra_loi.csv`, `vi_du_chay_thu/`, `nghien_cuu_2/ngh
 | Aya Expanse 8B | [CC BY-NC 4.0](https://huggingface.co/CohereLabs/aya-expanse-8b) and the [Cohere Labs acceptable use policy](https://docs.cohere.com/docs/c4ai-acceptable-use-policy) | Use its outputs for non-commercial purposes only |
 | Llama 3.1 8B | [Llama 3.1 Community License](https://dev.meta.ai/llama/llama3_1/license) | Using its outputs to build a model that you distribute carries a naming condition |
 | Gemma 3 4B | [Gemma terms](https://ai.google.dev/gemma/terms) | |
-| Qwen 2.5 3B (pilot only) | [Qwen research license](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE) | Non-commercial |
+| Qwen 2.5 3B (pilot only) | [Qwen research license](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE) | Non-commercial; a model trained on its outputs and then distributed must display "Built with Qwen" or "Improved using Qwen" |
 | Qwen 2.5 7B, Sailor2 8B | Apache 2.0 | |
 
 This summary is for convenience; the linked terms are what applies.
