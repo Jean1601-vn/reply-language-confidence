@@ -1,0 +1,49 @@
+Ban thiet ke 6f7f56ee35cb ['llama3.1:8b', 'sailor2:8b']
+  llama3.1:8b 200/4500, 444 giay
+  llama3.1:8b 400/4500, 769 giay
+  llama3.1:8b 600/4500, 1082 giay
+  llama3.1:8b 800/4500, 1402 giay
+  llama3.1:8b 1000/4500, 1722 giay
+  llama3.1:8b 1200/4500, 2035 giay
+  llama3.1:8b 1400/4500, 2350 giay
+  llama3.1:8b 1600/4500, 2660 giay
+  llama3.1:8b 1800/4500, 2978 giay
+  llama3.1:8b 2000/4500, 3300 giay
+  llama3.1:8b 2200/4500, 3620 giay
+  llama3.1:8b 2400/4500, 3933 giay
+  llama3.1:8b 2600/4500, 4249 giay
+  llama3.1:8b 2800/4500, 4565 giay
+  llama3.1:8b 3000/4500, 4868 giay
+  llama3.1:8b 3200/4500, 5183 giay
+  llama3.1:8b 3400/4500, 5491 giay
+  llama3.1:8b 3600/4500, 5806 giay
+  llama3.1:8b 3800/4500, 6117 giay
+  llama3.1:8b 4000/4500, 6427 giay
+  llama3.1:8b 4200/4500, 6753 giay
+  llama3.1:8b 4400/4500, 7060 giay
+llama3.1:8b: them 4500 cau tra loi, 7244 giay
+llama3.1:8b con thieu 0
+  sailor2:8b 200/4500, 426 giay
+  sailor2:8b 400/4500, 871 giay
+  sailor2:8b 600/4500, 1314 giay
+  sailor2:8b 800/4500, 1739 giay
+  sailor2:8b 1000/4500, 2164 giay
+  sailor2:8b 1200/4500, 2582 giay
+  sailor2:8b 1400/4500, 2990 giay
+  sailor2:8b 1600/4500, 3391 giay
+  sailor2:8b 1800/4500, 3813 giay
+  sailor2:8b 2000/4500, 4237 giay
+  sailor2:8b 2200/4500, 4674 giay
+  sailor2:8b 2400/4500, 5100 giay
+  sailor2:8b 2600/4500, 5523 giay
+  sailor2:8b 2800/4500, 5947 giay
+  sailor2:8b 3000/4500, 6369 giay
+  sailor2:8b 3200/4500, 6799 giay
+  sailor2:8b 3400/4500, 7208 giay
+  sailor2:8b 3600/4500, 7643 giay
+  sailor2:8b 3800/4500, 8047 giay
+  sailor2:8b 4000/4500, 8464 giay
+  sailor2:8b 4200/4500, 8901 giay
+  sailor2:8b 4400/4500, 9314 giay
+sailor2:8b: them 4500 cau tra loi, 9571 giay
+sailor2:8b con thieu 0

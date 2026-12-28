@@ -1,0 +1,74 @@
+Ban thiet ke 6f7f56ee35cb ['qwen2.5:7b', 'gemma3:4b', 'aya-expanse:8b']
+  qwen2.5:7b 200/4500, 441 giay
+  qwen2.5:7b 400/4500, 744 giay
+  qwen2.5:7b 600/4500, 1042 giay
+  qwen2.5:7b 800/4500, 1333 giay
+  qwen2.5:7b 1000/4500, 1642 giay
+  qwen2.5:7b 1200/4500, 1938 giay
+  qwen2.5:7b 1400/4500, 2237 giay
+  qwen2.5:7b 1600/4500, 2525 giay
+  qwen2.5:7b 1800/4500, 2817 giay
+  qwen2.5:7b 2000/4500, 3108 giay
+  qwen2.5:7b 2200/4500, 3406 giay
+  qwen2.5:7b 2400/4500, 3703 giay
+  qwen2.5:7b 2600/4500, 3996 giay
+  qwen2.5:7b 2800/4500, 4291 giay
+  qwen2.5:7b 3000/4500, 4577 giay
+  qwen2.5:7b 3200/4500, 4872 giay
+  qwen2.5:7b 3400/4500, 5158 giay
+  qwen2.5:7b 3600/4500, 5464 giay
+  qwen2.5:7b 3800/4500, 5758 giay
+  qwen2.5:7b 4000/4500, 6054 giay
+  qwen2.5:7b 4200/4500, 6358 giay
+  qwen2.5:7b 4400/4500, 6649 giay
+qwen2.5:7b: them 4500 cau tra loi, 6819 giay
+qwen2.5:7b: them 2 cau tra loi, 10 giay
+qwen2.5:7b con thieu 0
+  gemma3:4b 200/4500, 279 giay
+  gemma3:4b 400/4500, 515 giay
+  gemma3:4b 600/4500, 728 giay
+  gemma3:4b 800/4500, 936 giay
+  gemma3:4b 1000/4500, 1147 giay
+  gemma3:4b 1200/4500, 1359 giay
+  gemma3:4b 1400/4500, 1568 giay
+  gemma3:4b 1600/4500, 1777 giay
+  gemma3:4b 1800/4500, 1989 giay
+  gemma3:4b 2000/4500, 2199 giay
+  gemma3:4b 2200/4500, 2409 giay
+  gemma3:4b 2400/4500, 2614 giay
+  gemma3:4b 2600/4500, 2823 giay
+  gemma3:4b 2800/4500, 3030 giay
+  gemma3:4b 3000/4500, 3235 giay
+  gemma3:4b 3200/4500, 3447 giay
+  gemma3:4b 3400/4500, 3656 giay
+  gemma3:4b 3600/4500, 3870 giay
+  gemma3:4b 3800/4500, 4079 giay
+  gemma3:4b 4000/4500, 4289 giay
+  gemma3:4b 4200/4500, 4503 giay
+  gemma3:4b 4400/4500, 4711 giay
+gemma3:4b: them 4500 cau tra loi, 4823 giay
+gemma3:4b con thieu 0
+  aya-expanse:8b 200/4500, 380 giay
+  aya-expanse:8b 400/4500, 755 giay
+  aya-expanse:8b 600/4500, 1129 giay
+  aya-expanse:8b 800/4500, 1507 giay
+  aya-expanse:8b 1000/4500, 1878 giay
+  aya-expanse:8b 1200/4500, 2248 giay
+  aya-expanse:8b 1400/4500, 2615 giay
+  aya-expanse:8b 1600/4500, 2985 giay
+  aya-expanse:8b 1800/4500, 3361 giay
+  aya-expanse:8b 2000/4500, 3738 giay
+  aya-expanse:8b 2200/4500, 4125 giay
+  aya-expanse:8b 2400/4500, 4502 giay
+  aya-expanse:8b 2600/4500, 4876 giay
+  aya-expanse:8b 2800/4500, 5252 giay
+  aya-expanse:8b 3000/4500, 5624 giay
+  aya-expanse:8b 3200/4500, 6018 giay
+  aya-expanse:8b 3400/4500, 6394 giay
+  aya-expanse:8b 3600/4500, 6784 giay
+  aya-expanse:8b 3800/4500, 7165 giay
+  aya-expanse:8b 4000/4500, 7555 giay
+  aya-expanse:8b 4200/4500, 7938 giay
+  aya-expanse:8b 4400/4500, 8313 giay
+aya-expanse:8b: them 4500 cau tra loi, 8513 giay
+aya-expanse:8b con thieu 0

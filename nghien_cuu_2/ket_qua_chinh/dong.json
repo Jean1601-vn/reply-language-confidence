@@ -1,0 +1,18 @@
+{
+  "dong_luc": "2026-12-28T11:30:15Z",
+  "thiet_ke": "6f7f56ee35cb",
+  "con_thieu": {
+    "qwen2.5:7b": 0,
+    "llama3.1:8b": 0,
+    "gemma3:4b": 0,
+    "aya-expanse:8b": 0,
+    "sailor2:8b": 0
+  },
+  "ma_bam": {
+    "chinh_qwen2.5-7b.jsonl": "2ce4b6bec17f99695c7461c81774279af1fa5251d7347c750724876a3eb04c65",
+    "chinh_llama3.1-8b.jsonl": "10696e8983b8fdee336652b980cd952c3791dddd298d1850b8f1304a305ac4b1",
+    "chinh_gemma3-4b.jsonl": "4730ee67834f1b0bf5fac494e4d9c33d34dfc04f703f44b74118eb39da08cda5",
+    "chinh_aya-expanse-8b.jsonl": "8567efd536ebc3dd481831ce5bcb77d23e052bf0d0e18a8aca7e234832c0f010",
+    "chinh_sailor2-8b.jsonl": "ea38a2619e2be4e452b6f4c4305a9861fd48f124fe2db4f7166d1c44247a08be"
+  }
+}
